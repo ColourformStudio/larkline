@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our Team | Larkline Estates Manhattan</title>
+  <meta name="description" content="Meet Managing Director Claire Morgan and the four dedicated Manhattan sales agents at Larkline Estates on Hudson Street in Tribeca.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header site-header-light bg-light-1 boxed-l pad-tb-20">
+    <div class="flex-row flex-align-center flex-justify-between gap-24">
+      <a href="index.html" class="site-logo-link" aria-label="Larkline Estates Home">
+        <img class="site-logo-img" src="assets/larkline-logo.svg" alt="Larkline Estates Manhattan">
+      </a>
+
+      <nav class="desktop-nav-group flex-row flex-align-center gap-32" aria-label="Primary navigation">
+        <ul class="nav-links flex-row flex-align-center gap-24">
+          <li><a href="properties.html" class="nav-link body-on-light">Properties</a></li>
+          <li><a href="index.html#neighborhoods" class="nav-link body-on-light">Neighborhoods</a></li>
+          <li><a href="team.html" class="nav-link nav-link-active heading-on-light">Our Team</a></li>
+          <li><a href="articles.html" class="nav-link body-on-light">Articles</a></li>
+        </ul>
+      </nav>
+
+      <div class="desktop-nav-group flex-row flex-align-center gap-20">
+        <a href="tel:2125550100" class="header-phone detail-on-light">212-555-0100</a>
+        <a href="index.html#valuation" class="btn-solid">Request Valuation</a>
+      </div>
+
+      <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu-team" aria-label="Open navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-menu-team" class="mobile-drawer flex-column gap-20 pad-tb-24" data-mobile-drawer>
+      <ul class="nav-links flex-column gap-16">
+        <li><a href="properties.html" class="nav-link body-l body-on-light">Properties</a></li>
+        <li><a href="index.html#neighborhoods" class="nav-link body-l body-on-light">Neighborhoods</a></li>
+        <li><a href="team.html" class="nav-link body-l heading-on-light">Our Team</a></li>
+        <li><a href="articles.html" class="nav-link body-l body-on-light">Articles</a></li>
+      </ul>
+      <a href="tel:2125550100" class="header-phone body-l heading-on-light">Call Tribeca Office: 212-555-0100</a>
+      <div class="flex-row">
+        <a href="index.html#valuation" class="btn-solid">Request a home valuation</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main bg-light-1">
+    <section class="bg-light-1 boxed-m pad-tb-64 flex-column gap-24">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb-list flex-row flex-wrap flex-align-center gap-8 body-s detail-on-light">
+          <li><a href="index.html" class="text-link link-on-light">Home</a></li>
+          <li aria-hidden="true">/</li>
+          <li class="heading-on-light">Our Team</li>
+        </ol>
+      </nav>
+
+      <div class="flex-column gap-16 hero-copy-block fade-in-up">
+        <span class="sub-title subtitle-on-light">Hudson Street, Tribeca · Since 2017</span>
+        <h1 class="title-1 heading-on-light">One agent from first coffee to closing</h1>
+        <p class="body-l body-on-light">
+          We keep Larkline small so clients are never handed off to junior associates. Reach any of our specialists directly by phone, WhatsApp, or email.
+        </p>
+      </div>
+    </section>
+
+    <section class="bg-dark-1 boxed-m pad-tb-80 body-on-dark">
+      <div class="office-showcase-grid gap-40">
+        <div class="office-visual-wrap">
+          <img class="office-photo shadow-l" src="assets/tribeca-office.png" alt="Larkline Estates team inside the Hudson Street office in Tribeca">
+        </div>
+
+        <div class="flex-column gap-20">
+          <span class="sub-title subtitle-on-dark">Managing Director</span>
+          <h2 class="title-2 heading-on-dark">Claire Morgan</h2>
+          <p class="body-l body-on-dark">
+            I started Larkline Estates nine years ago after leaving a large Manhattan brokerage where homeowners rarely heard from the person who pitched their listing. Here, we take on fewer clients on purpose so every sale receives steady, direct care.
+          </p>
+          <div class="flex-row flex-wrap gap-20">
+            <a href="tel:2125550100" class="text-link link-on-dark">Office: 212-555-0100</a>
+            <a href="mailto:hello@larkline.example" class="text-link link-on-dark">hello@larkline.example</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-light-2 boxed-m pad-tb-80 flex-column gap-32">
+      <div class="flex-column gap-12">
+        <span class="sub-title subtitle-on-light">Neighborhood Specialists</span>
+        <h2 class="title-2 heading-on-light">Four agents who know Manhattan block by block</h2>
+      </div>
+
+      <div class="grid-2 gap-32" data-team-grid>
+        <!-- Populated by app.js -->
+      </div>
+
+      <div class="card pad-32 flex-row flex-wrap flex-align-center flex-justify-between gap-24 shadow-s">
+        <div class="flex-column gap-8">
+          <span class="sub-title subtitle-on-light">Ready to Talk About Selling?</span>
+          <h3 class="title-4 heading-on-light">Request a valuation with Claire &amp; your block specialist</h3>
+          <p class="body-m body-on-light">Every inquiry is logged and tracked so your request receives a reply within one business day.</p>
+        </div>
+        <a href="index.html#valuation" class="btn-solid">Request a home valuation</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer bg-dark-1 boxed-l pad-tb-64 body-on-dark">
+    <div class="footer-curtain-inner flex-column gap-40">
+    <div class="footer-grid gap-32">
+      <div class="flex-column flex-align-start gap-16">
+        <img class="site-logo-img" src="assets/larkline-logo-white.svg" alt="Larkline Estates Manhattan">
+        <p class="body-s detail-on-dark">
+          Small by design. Nine years helping Manhattan homeowners sell thoughtfully and guiding buyers block by block.
+        </p>
+      </div>
+
+      <div class="flex-column gap-12">
+        <h3 class="title-6 heading-on-dark">Tribeca Office</h3>
+        <ul class="footer-list flex-column gap-8 body-s detail-on-dark">
+          <li>Hudson Street, Tribeca</li>
+          <li>New York, NY</li>
+          <li><a href="tel:2125550100" class="footer-link">212-555-0100</a></li>
+          <li><a href="mailto:hello@larkline.example" class="footer-link">hello@larkline.example</a></li>
+        </ul>
+      </div>
+
+      <div class="flex-column gap-12">
+        <h3 class="title-6 heading-on-dark">Explore</h3>
+        <ul class="footer-list flex-column gap-8 body-s detail-on-dark">
+          <li><a href="properties.html" class="footer-link">Properties</a></li>
+          <li><a href="property.html?listing=cobblestone-loft" class="footer-link">Featured Residence</a></li>
+          <li><a href="team.html" class="footer-link">Our Team</a></li>
+          <li><a href="articles.html" class="footer-link">Articles</a></li>
+        </ul>
+      </div>
+
+      <div class="flex-column gap-12">
+        <h3 class="title-6 heading-on-dark">For Sellers</h3>
+        <ul class="footer-list flex-column gap-8 body-s detail-on-dark">
+          <li><a href="index.html#valuation" class="footer-link">Request a home valuation</a></li>
+          <li><a href="article.html?post=five-things-apartment-value" class="footer-link">Apartment value guide</a></li>
+          <li><a href="team.html" class="footer-link">Direct agent contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="dark-rule pad-tb-24 flex-row flex-wrap flex-justify-between gap-16 body-s detail-on-dark">
+      <span>Larkline Estates · Hudson Street, Tribeca</span>
+      <span>Fictional agency prototype for web design exercise. Listings and contact details are placeholders.</span>
+    </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

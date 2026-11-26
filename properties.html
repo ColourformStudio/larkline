@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manhattan Properties | Larkline Estates</title>
+  <meta name="description" content="Browse Manhattan lofts, co-ops, condos, and townhouses represented exclusively by Larkline Estates.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-archive-page>
+
+  <header class="site-header site-header-light bg-light-1 boxed-l pad-tb-20">
+    <div class="flex-row flex-align-center flex-justify-between gap-24">
+      <a href="index.html" class="site-logo-link" aria-label="Larkline Estates Home">
+        <img class="site-logo-img" src="assets/larkline-logo.svg" alt="Larkline Estates Manhattan">
+      </a>
+
+      <nav class="desktop-nav-group flex-row flex-align-center gap-32" aria-label="Primary navigation">
+        <ul class="nav-links flex-row flex-align-center gap-24">
+          <li><a href="properties.html" class="nav-link nav-link-active heading-on-light">Properties</a></li>
+          <li><a href="index.html#neighborhoods" class="nav-link body-on-light">Neighborhoods</a></li>
+          <li><a href="team.html" class="nav-link body-on-light">Our Team</a></li>
+          <li><a href="articles.html" class="nav-link body-on-light">Articles</a></li>
+        </ul>
+      </nav>
+
+      <div class="desktop-nav-group flex-row flex-align-center gap-20">
+        <a href="tel:2125550100" class="header-phone detail-on-light">212-555-0100</a>
+        <a href="index.html#valuation" class="btn-solid">Request Valuation</a>
+      </div>
+
+      <button type="button" class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-menu-archive" aria-label="Open navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobile-menu-archive" class="mobile-drawer flex-column gap-20 pad-tb-24" data-mobile-drawer>
+      <ul class="nav-links flex-column gap-16">
+        <li><a href="properties.html" class="nav-link body-l heading-on-light">Properties</a></li>
+        <li><a href="index.html#neighborhoods" class="nav-link body-l body-on-light">Neighborhoods</a></li>
+        <li><a href="team.html" class="nav-link body-l body-on-light">Our Team</a></li>
+        <li><a href="articles.html" class="nav-link body-l body-on-light">Articles</a></li>
+      </ul>
+      <a href="tel:2125550100" class="header-phone body-l heading-on-light">Call Tribeca Office: 212-555-0100</a>
+      <div class="flex-row">
+        <a href="index.html#valuation" class="btn-solid">Request a home valuation</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="site-main bg-light-1">
+    <section class="bg-light-1 boxed-m pad-tb-64 flex-column gap-24">
+      <nav aria-label="Breadcrumb">
+        <ol class="breadcrumb-list flex-row flex-wrap flex-align-center gap-8 body-s detail-on-light">
+          <li><a href="index.html" class="text-link link-on-light">Home</a></li>
+          <li aria-hidden="true">/</li>
+          <li class="heading-on-light">Properties</li>
+        </ol>
+      </nav>
+
+      <div class="flex-column gap-16 hero-copy-block fade-in-up">
+        <span class="sub-title subtitle-on-light">Manhattan Sales Portfolio</span>
+        <h1 class="title-1 heading-on-light">Curated homes across twelve neighborhoods</h1>
+        <p class="body-l body-on-light">
+          We represent co-ops, condominiums, lofts, and townhouses for sale across Manhattan. Every residence belongs to one dedicated agent you can contact directly.
+        </p>
+      </div>
+    </section>
+
+    <section class="bg-light-2 boxed-m pad-tb-64 flex-column gap-32">
+      <div class="card pad-24 flex-column gap-24 shadow-s">
+        <div class="archive-filters-bar gap-20">
+          <div class="flex-column gap-4">
+            <label for="archive-neighborhood" class="field-label">Neighborhood</label>
+            <select id="archive-neighborhood" class="field-control">
+              <option value="All">All neighborhoods</option>
+              <option value="Tribeca">Tribeca</option>
+              <option value="SoHo">SoHo</option>
+              <option value="Financial District">Financial District</option>
+              <option value="West Village">West Village</option>
+              <option value="Chelsea">Chelsea</option>
+              <option value="East Village">East Village</option>
+              <option value="Upper West Side">Upper West Side</option>
+              <option value="Upper East Side">Upper East Side</option>
+              <option value="Gramercy">Gramercy</option>
+              <option value="Midtown">Midtown</option>
+              <option value="Hudson Yards">Hudson Yards</option>
+              <option value="Harlem">Harlem</option>
+            </select>
+          </div>
+
+          <div class="flex-column gap-4">
+            <label for="archive-type" class="field-label">Home type</label>
+            <select id="archive-type" class="field-control">
+              <option value="All">All types</option>
+              <option value="Loft">Loft</option>
+              <option value="Condo">Condo</option>
+              <option value="Co-op">Co-op</option>
+              <option value="Townhouse">Townhouse</option>
+            </select>
+          </div>
+
+          <div class="flex-column gap-8">
+            <span class="field-label">Status</span>
+            <div class="flex-row flex-wrap gap-8" role="group" aria-label="Filter by listing status">
+              <button type="button" class="filter-pill is-active" data-archive-status="All">All</button>
+              <button type="button" class="filter-pill" data-archive-status="For sale">For sale</button>
+              <button type="button" class="filter-pill" data-archive-status="Under contract">Under contract</button>
+              <button type="button" class="filter-pill" data-archive-status="Sold">Sold</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex-row flex-wrap flex-justify-between flex-align-center gap-12">
+          <span class="body-s detail-on-light" data-archive-count>Showing 12 of 12 Manhattan residences</span>
+          <button type="button" class="text-link link-on-light body-s btn-text-reset" data-archive-reset>Reset filters</button>
+        </div>
+      </div>
+
+      <div class="grid-2 gap-32" data-archive-grid>
+        <!-- Populated by app.js -->
+      </div>
+
+      <div class="card pad-32 flex-column flex-align-center text-center gap-16 hidden" data-archive-empty>
+        <h2 class="title-4 heading-on-light">No residences match that combination</h2>
+        <p class="body-m body-on-light">Try clearing one filter or reach out to our Hudson Street office to hear about upcoming private listings.</p>
+        <button type="button" class="btn-outline" data-archive-reset>Show all 12 residences</button>
+      </div>
+
+      <div class="card pad-32 flex-row flex-wrap flex-align-center flex-justify-between gap-24 shadow-s">
+        <div class="flex-column gap-8">
+          <span class="sub-title subtitle-on-light">Considering Selling?</span>
+          <h2 class="title-4 heading-on-light">See what your Manhattan home could trade for</h2>
+          <p class="body-m body-on-light">Every valuation request goes directly to Claire Morgan and your neighborhood specialist.</p>
+        </div>
+        <a href="index.html#valuation" class="btn-solid">Request a home valuation</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer bg-dark-1 boxed-l pad-tb-64 body-on-dark">
+    <div class="footer-curtain-inner flex-column gap-40">
+    <div class="footer-grid gap-32">
+      <div class="flex-column flex-align-start gap-16">
+        <img class="site-logo-img" src="assets/larkline-logo-white.svg" alt="Larkline Estates Manhattan">
+        <p class="body-s detail-on-dark">
+          Small by design. Nine years helping Manhattan homeowners sell thoughtfully and guiding buyers block by block.
+        </p>
+      </div>
+
+      <div class="flex-column gap-12">
+        <h3 class="title-6 heading-on-dark">Tribeca Office</h3>
+        <ul class="footer-list flex-column gap-8 body-s detail-on-dark">
+          <li>Hudson Street, Tribeca</li>
+          <li>New York, NY</li>
+          <li><a href="tel:2125550100" class="footer-link">212-555-0100</a></li>
+          <li><a href="mailto:hello@larkline.example" class="footer-link">hello@larkline.example</a></li>
+        </ul>
+      </div>
+
+      <div class="flex-column gap-12">
+        <h3 class="title-6 heading-on-dark">Explore</h3>
+        <ul class="footer-list flex-column gap-8 body-s detail-on-dark">
+          <li><a href="properties.html" class="footer-link">Properties</a></li>
+          <li><a href="property.html?listing=cobblestone-loft" class="footer-link">Featured Residence</a></li>
+          <li><a href="team.html" class="footer-link">Our Team</a></li>
+          <li><a href="articles.html" class="footer-link">Articles</a></li>
+        </ul>
+      </div>
+
+      <div class="flex-column gap-12">
+        <h3 class="title-6 heading-on-dark">For Sellers</h3>
+        <ul class="footer-list flex-column gap-8 body-s detail-on-dark">
+          <li><a href="index.html#valuation" class="footer-link">Request a home valuation</a></li>
+          <li><a href="article.html?post=five-things-apartment-value" class="footer-link">Apartment value guide</a></li>
+          <li><a href="team.html" class="footer-link">Direct agent contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="dark-rule pad-tb-24 flex-row flex-wrap flex-justify-between gap-16 body-s detail-on-dark">
+      <span>Larkline Estates · Hudson Street, Tribeca</span>
+      <span>Fictional agency prototype for web design exercise. Listings and contact details are placeholders.</span>
+    </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
